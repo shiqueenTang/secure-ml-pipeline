@@ -1,0 +1,4 @@
+__pycache__/
+*.pem
+.local/
+.DS_Store

@@ -1,0 +1,29 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f6ec6ad29d65dcb9609fb93f9e9a114d8f654b020cbe8d925f7f01d3bc2ce44b"
+        }
+      ],
+      "name": "python",
+      "type": "application",
+      "version": "3.13.3"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6cb0cdd902690685d1ba3a40b94e852789e24c7354ff91f2ea0faf9c806e9412"
+        }
+      ],
+      "name": "openssl",
+      "type": "application",
+      "version": "3.5.0"
+    }
+  ],
+  "specVersion": "1.5",
+  "version": 1
+}

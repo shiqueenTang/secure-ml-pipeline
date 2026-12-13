@@ -1,0 +1,10 @@
+{
+  "correct_of_200": 193,
+  "files": {
+    "model.json": "b93f2b2c53aebac801bcaefa51c191e7461b559900919b0535b507bb43476f73",
+    "sbom.json": "669097d6d9ff22fed6f0e95b869a44b464ae6de16b811533226b1c27d1719bf7"
+  },
+  "format": 1,
+  "source_sha256": "a2f1d6e161c7bc9d4e4b92753a66aa2792de6300223ad51713f39ca4953245bf",
+  "training_sha256": "16623eba4015cc7a83872ffa20eff85a142404407b990f5697c94bbfda9c33a3"
+}
